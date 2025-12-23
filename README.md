@@ -9,7 +9,7 @@
 - 问题分类（意图识别）
 - 在线调试
 
-工作流执行引擎实现：[WorkflowEngine.java](https://github.com/NingNing0111/spring-ai-workflow/blob/master/src/main/java/com/huice/ai/aiworkflow/WorkflowEngine.java)
+工作流执行引擎实现：[WorkflowEngine.java](https://github.com/NingNing0111/spring-ai-workflow-demo/blob/master/src/main/java/com/huice/ai/aiworkflow/WorkflowEngine.java)
 
 
 > 由于是个演示项目，所以功能做的非常简单 
