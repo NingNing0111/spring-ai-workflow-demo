@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ai-workflow
+
+  ai:
+    openai:
+      base-url: https://api.example.com
+      api-key: sk-xxxxx
+
